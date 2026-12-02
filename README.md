@@ -13,8 +13,8 @@
 <a href="https://leetcode.com/u/yashyogender/">
   <img src="https://img.shields.io/badge/solved-286-8b5cf6?style=for-the-badge&labelColor=0b0d1a" alt="solved" />
 </a>
-<img src="https://img.shields.io/badge/easy-161-2dd4bf?style=for-the-badge&labelColor=0b0d1a" alt="easy" />
-<img src="https://img.shields.io/badge/medium-116-fbbf24?style=for-the-badge&labelColor=0b0d1a" alt="medium" />
+<img src="https://img.shields.io/badge/easy-160-2dd4bf?style=for-the-badge&labelColor=0b0d1a" alt="easy" />
+<img src="https://img.shields.io/badge/medium-117-fbbf24?style=for-the-badge&labelColor=0b0d1a" alt="medium" />
 <img src="https://img.shields.io/badge/hard-9-f472b6?style=for-the-badge&labelColor=0b0d1a" alt="hard" />
 
 <br/>
@@ -30,11 +30,11 @@
 
 ### ▶️ Algorithm Replay — a different one every day
 
-<img src="assets/algo_replay.svg" width="100%" alt="Two Sum II - Input Array Is Sorted executing step by step" />
+<img src="assets/algo_replay.svg" width="100%" alt="Maximum Average Subarray I executing step by step" />
 
 > Not a loop of pictures. The algorithm is really run at build time and every
 > comparison, pointer move and window slide it makes becomes a frame. Today it is
-> **[#167 Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)** — Two Pointers, O(n).
+> **[#643 Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/)** — Sliding Window, O(n).
 > Tomorrow it will be a different one.
 
 <br/>

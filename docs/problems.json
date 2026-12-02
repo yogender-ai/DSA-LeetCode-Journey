@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-01T14:14:34+05:30",
+ "generated": "2026-12-02T07:08:51+05:30",
  "user": "yashyogender",
  "repo": "yogender-ai/DSA-LeetCode-Journey",
  "stats": {
   "solved": 286,
-  "easy": 161,
-  "medium": 116,
+  "easy": 160,
+  "medium": 117,
   "hard": 9,
   "streak": 74,
   "longest": 74,
@@ -14,7 +14,7 @@
   "topPct": 26.71,
   "level": 17,
   "rank": "Grandmaster Alchemist 👑",
-  "xp": 6855,
+  "xp": 6870,
   "repoEntries": 287
  },
  "problems": [
