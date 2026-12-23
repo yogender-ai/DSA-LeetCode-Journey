@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:50:17+05:30",
+ "generated": "2026-12-24T04:10:47+05:30",
  "user": "yashyogender",
  "repo": "yogender-ai/DSA-LeetCode-Journey",
  "stats": {
@@ -9,12 +9,12 @@
   "hard": 9,
   "streak": 74,
   "longest": 74,
-  "active": 228,
+  "active": 227,
   "rating": 1585.61,
   "topPct": 26.75,
   "level": 17,
   "rank": "Grandmaster Alchemist 👑",
-  "xp": 6855,
+  "xp": 6850,
   "repoEntries": 287
  },
  "problems": [
@@ -610,7 +610,7 @@
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
    "lang": "Python",
-   "path": "2026/09-September/14-09-26/0380-insert-delete-getrandom-o1.py",
+   "path": "2026/09-September/12-09-26/0380-insert-delete-getrandom-o1.py",
    "url": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
    "time": "O(n)",
    "space": "O(1)",
@@ -625,7 +625,7 @@
    "difficulty": "Medium",
    "pattern": "Arrays & Hashing",
    "lang": "Python",
-   "path": "2026/09-September/12-09-26/0380-insert-delete-getrandom-o1.py",
+   "path": "2026/09-September/14-09-26/0380-insert-delete-getrandom-o1.py",
    "url": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
    "time": "O(n)",
    "space": "O(1)",
