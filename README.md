@@ -548,7 +548,7 @@ DSA-LeetCode-Journey/
 
 | # | Problem | Difficulty | Solution | Time | Solved Dates |
 |:-:|:--|:-:|:-:|:-:|:--|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | [C++](2026/06-June/26-06-26/0001-two-sum.cpp) · [Python](2026/10-October/16-10-26/0001-two-sum.py) · [Python](2026/10-October/04-10-26/0001-two-sum.py) · [Python](2026/10-October/17-10-26/0001-two-sum.py) · [Python](2026/10-October/13-10-26/0001-two-sum.py) · [Python](2026/10-October/18-10-26/0001-two-sum.py) · [Python](2026/08-August/14-08-26/0001-two-sum.py) · [Python](2026/09-September/24-09-26/0001-two-sum.py) | O(n) | 26 Jun 2026, 14 Aug 2026, 24 Sep 2026, 04 Oct 2026, 13 Oct 2026, 16 Oct 2026, 17 Oct 2026, 18 Oct 2026 |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | [Python](2026/08-August/14-08-26/0001-two-sum.py) · [C++](2026/06-June/26-06-26/0001-two-sum.cpp) · [Python](2026/10-October/13-10-26/0001-two-sum.py) · [Python](2026/10-October/18-10-26/0001-two-sum.py) · [Python](2026/10-October/17-10-26/0001-two-sum.py) · [Python](2026/10-October/04-10-26/0001-two-sum.py) · [Python](2026/10-October/16-10-26/0001-two-sum.py) · [Python](2026/09-September/24-09-26/0001-two-sum.py) | O(n) | 26 Jun 2026, 14 Aug 2026, 24 Sep 2026, 04 Oct 2026, 13 Oct 2026, 16 Oct 2026, 17 Oct 2026, 18 Oct 2026 |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | 🟢 Easy | [C++](2026/10-October/01-10-26/0013-roman-to-integer.cpp) | O(n) · Runtime: 0 ms (Beats 100.0%) | 01 Oct 2026 |
 | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | 🟡 Medium | [C++](2026/02-February/06-02-26/0017-letter-combinations-of-a-phone-number.cpp) | O(n) | 06 Feb 2026 |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | 🟢 Easy | [C++](2026/06-June/26-06-26/0026-remove-duplicates-from-sorted-array.cpp) | O(n) | 26 Jun 2026 |
@@ -613,7 +613,7 @@ DSA-LeetCode-Journey/
 |:-:|:--|:-:|:-:|:-:|:--|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | [Python](2026/07-July/28-07-26/0001-two-sum.py) | O(n log n) | 28 Jul 2026 |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium | [Python](2026/08-August/19-08-26/0011-container-with-most-water.py) | O(n) | 19 Aug 2026 |
-| 15 | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | [C++](2026/05-May/20-05-26/0015-3sum.cpp) · [Python](2026/08-August/20-08-26/0015-3sum.py) | O(n) | 20 May 2026, 20 Aug 2026 |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | [Python](2026/08-August/20-08-26/0015-3sum.py) · [C++](2026/05-May/20-05-26/0015-3sum.cpp) | O(n) | 20 May 2026, 20 Aug 2026 |
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 Medium | [C++](2026/02-February/07-02-26/0031-next-permutation.cpp) | O(n) | 07 Feb 2026 |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | 🔴 Hard | [C++](2026/02-February/09-02-26/0042-trapping-rain-water.cpp) | O(n) | 09 Feb 2026 |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | 🟢 Easy | [C++](2026/06-June/26-06-26/0088-merge-sorted-array.cpp) | O(n) | 26 Jun 2026 |
@@ -643,7 +643,7 @@ DSA-LeetCode-Journey/
 
 | # | Problem | Difficulty | Solution | Time | Solved Dates |
 |:-:|:--|:-:|:-:|:-:|:--|
-| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 Medium | [C++](2026/02-February/01-02-26/0003-longest-substring-without-repeating-characters.cpp) · [Python](2026/08-August/14-08-26/0003-longest-substring-without-repeating-characters.py) · [C++](2026/09-September/26-09-26/0003-longest-substring-without-repeating-characters.cpp) | O(N) or O(N^2) depending on find/erase implementation, Space: O(N) | 01 Feb 2026, 14 Aug 2026, 26 Sep 2026 |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 Medium | [Python](2026/08-August/14-08-26/0003-longest-substring-without-repeating-characters.py) · [C++](2026/02-February/01-02-26/0003-longest-substring-without-repeating-characters.cpp) · [C++](2026/09-September/26-09-26/0003-longest-substring-without-repeating-characters.cpp) | O(n) | 01 Feb 2026, 14 Aug 2026, 26 Sep 2026 |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | 🟢 Easy | [C++](2025/12-December/28-12-25/0219-contains-duplicate-ii.cpp) | O(n) | 28 Dec 2025 |
 
 ### ➕ Prefix Sum
@@ -665,7 +665,7 @@ DSA-LeetCode-Journey/
 
 | # | Problem | Difficulty | Solution | Time | Solved Dates |
 |:-:|:--|:-:|:-:|:-:|:--|
-| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | [C++](2026/02-February/10-02-26/0020-valid-parentheses.cpp) · [Python](2026/10-October/07-10-26/0020-valid-parentheses.py) · [C++](2026/10-October/01-10-26/0020-valid-parentheses.cpp) | O(n) | 10 Feb 2026, 01 Oct 2026, 07 Oct 2026 |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | [C++](2026/10-October/01-10-26/0020-valid-parentheses.cpp) · [Python](2026/10-October/07-10-26/0020-valid-parentheses.py) · [C++](2026/02-February/10-02-26/0020-valid-parentheses.cpp) | O(n) · Runtime: 0 ms (Beats 100.0%) | 10 Feb 2026, 01 Oct 2026, 07 Oct 2026 |
 | 32 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | 🔴 Hard | [C++](2026/02-February/11-02-26/0032-longest-valid-parentheses.cpp) | O(n) | 11 Feb 2026 |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | 🟢 Easy | [C++](2026/06-June/26-06-26/0094-binary-tree-inorder-traversal.cpp) | O(n) | 26 Jun 2026 |
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | 🟢 Easy | [C++](2026/06-June/26-06-26/0144-binary-tree-preorder-traversal.cpp) | O(n) | 26 Jun 2026 |
@@ -743,7 +743,7 @@ DSA-LeetCode-Journey/
 | # | Problem | Difficulty | Solution | Time | Solved Dates |
 |:-:|:--|:-:|:-:|:-:|:--|
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | 🟡 Medium | [Python](2026/09-September/18-09-26/0048-rotate-image.py) | O(n) | 18 Sep 2026 |
-| 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | [Python](2026/09-September/19-09-26/0054-spiral-matrix.py) · [Python](2026/09-September/28-09-26/0054-spiral-matrix.py) | O(n) | 19 Sep 2026, 28 Sep 2026 |
+| 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | [Python](2026/09-September/28-09-26/0054-spiral-matrix.py) · [Python](2026/09-September/19-09-26/0054-spiral-matrix.py) | O(n) · Runtime: 0 ms (Beats 100.0%) | 19 Sep 2026, 28 Sep 2026 |
 
 ### 🔤 Strings
 
@@ -846,38 +846,38 @@ DSA-LeetCode-Journey/
 | [Basic Recursion](2026/06-June/26-06-26/basic-recursion.cpp) | C++ | O(n) | 26 Jun 2026 |
 | [Basics](2026/07-July/29-07-26/basics.py) | Python | O(n) | 29 Jul 2026 |
 | [Binary Tree](2026/06-June/26-06-26/binary-tree.cpp) | C++ | O(n) | 26 Jun 2026 |
-| [Bitmanipulation](2026/02-February/16-02-26/bitmanipulation.cpp) | C++ | O(n) | 16 Feb 2026 |
 | [Bitmanipulation](2026/02-February/17-02-26/bitmanipulation.cpp) | C++ | O(n) | 17 Feb 2026 |
+| [Bitmanipulation](2026/02-February/16-02-26/bitmanipulation.cpp) | C++ | O(n) | 16 Feb 2026 |
 | [Bst Deletion](2026/06-June/26-06-26/bst-deletion.cpp) | C++ | O(n) | 26 Jun 2026 |
 | [Bst Insertion](2026/06-June/26-06-26/bst-insertion.cpp) | C++ | O(n) | 26 Jun 2026 |
 | [Bst Traversal](2026/06-June/26-06-26/bst-traversal.cpp) | C++ | O(n) | 26 Jun 2026 |
 | [Bubblesort](2026/06-June/26-06-26/bubblesort.cpp) | C++ | O(n) | 26 Jun 2026 |
 | [Bubblesort](2026/02-February/12-02-26/bubblesort.cpp) | C++ | O(n) | 12 Feb 2026 |
-| [Commands](2026/05-May/17-05-26/commands.sql) | SQL | O(n) | 17 May 2026 |
-| [Commands](2026/05-May/15-05-26/commands.sql) | SQL | O(n) | 15 May 2026 |
-| [Commands](2026/05-May/18-05-26/commands.sql) | SQL | O(n) | 18 May 2026 |
-| [Commands](2026/04-April/12-04-26/commands.sql) | SQL | O(n) | 12 Apr 2026 |
-| [Commands](2026/04-April/09-04-26/commands.sql) | SQL | O(n) | 09 Apr 2026 |
-| [Commands](2026/04-April/11-04-26/commands.sql) | SQL | O(n) | 11 Apr 2026 |
-| [Commands](2026/03-March/27-03-26/commands.sql) | SQL | O(n) | 27 Mar 2026 |
 | [Commands](2026/03-March/30-03-26/commands.sql) | SQL | O(n) | 30 Mar 2026 |
 | [Commands](2026/03-March/29-03-26/commands.sql) | SQL | O(n) | 29 Mar 2026 |
+| [Commands](2026/03-March/27-03-26/commands.sql) | SQL | O(n) | 27 Mar 2026 |
+| [Commands](2026/04-April/09-04-26/commands.sql) | SQL | O(n) | 09 Apr 2026 |
+| [Commands](2026/04-April/11-04-26/commands.sql) | SQL | O(n) | 11 Apr 2026 |
+| [Commands](2026/04-April/12-04-26/commands.sql) | SQL | O(n) | 12 Apr 2026 |
+| [Commands](2026/05-May/17-05-26/commands.sql) | SQL | O(n) | 17 May 2026 |
+| [Commands](2026/05-May/18-05-26/commands.sql) | SQL | O(n) | 18 May 2026 |
+| [Commands](2026/05-May/15-05-26/commands.sql) | SQL | O(n) | 15 May 2026 |
 | [Coversion Matrix To Adjacency](2026/04-April/08-04-26/coversion-matrix-to-adjacency.cpp) | C++ | O(n) | 08 Apr 2026 |
 | [Creation](2026/06-June/26-06-26/creation.cpp) | C++ | O(n) | 26 Jun 2026 |
-| [Cycle Detection](2026/04-April/21-04-26/cycle-detection.cpp) | C++ | O(n) | 21 Apr 2026 |
 | [Cycle Detection](2026/03-March/26-03-26/cycle-detection.cpp) | C++ | O(n) | 26 Mar 2026 |
+| [Cycle Detection](2026/04-April/21-04-26/cycle-detection.cpp) | C++ | O(n) | 21 Apr 2026 |
 | [Cycyle Detection Directed](2026/05-May/01-05-26/cycyle-detection-directed.cpp) | C++ | O(n) | 01 May 2026 |
-| [Dfs](2026/04-April/18-04-26/dfs.cpp) | C++ | O(n) | 18 Apr 2026 |
 | [Dfs](2026/03-March/24-03-26/dfs.cpp) | C++ | O(n) | 24 Mar 2026 |
+| [Dfs](2026/04-April/18-04-26/dfs.cpp) | C++ | O(n) | 18 Apr 2026 |
 | [Dijkstra](2026/05-May/18-05-26/dijkstra.cpp) | C++ | O(n) | 18 May 2026 |
 | [Frequency Count](2026/09-September/12-09-26/frequency-count.py) | Python | O(n) | 12 Sep 2026 |
-| [Graph](2026/02-February/21-02-26/graph.cpp) | C++ | O(n) | 21 Feb 2026 |
 | [Graph](2026/03-March/08-03-26/graph.cpp) | C++ | O(n) | 08 Mar 2026 |
 | [Graph](2026/03-March/22-03-26/graph.cpp) | C++ | O(n) | 22 Mar 2026 |
+| [Graph](2026/02-February/21-02-26/graph.cpp) | C++ | O(n) | 21 Feb 2026 |
 | [Graph Bfs](2026/04-April/07-04-26/graph-bfs.cpp) | C++ | O(n) | 07 Apr 2026 |
 | [Graph Everything](2026/04-April/09-04-26/graph-everything.cpp) | C++ | O(n) | 09 Apr 2026 |
-| [Graph List](2026/04-April/07-04-26/graph-list.cpp) | C++ | O(n) | 07 Apr 2026 |
 | [Graph List](2026/03-March/05-03-26/graph-list.cpp) | C++ | O(n) | 05 Mar 2026 |
+| [Graph List](2026/04-April/07-04-26/graph-list.cpp) | C++ | O(n) | 07 Apr 2026 |
 | [Graph List Weighted](2026/04-April/07-04-26/graph-list-weighted.cpp) | C++ | O(n) | 07 Apr 2026 |
 | [Graph Matrix](2026/04-April/06-04-26/graph-matrix.cpp) | C++ | O(n) | 06 Apr 2026 |
 | [Graphbfs](2026/03-March/23-03-26/graphbfs.cpp) | C++ | O(n) | 23 Mar 2026 |
@@ -904,11 +904,11 @@ DSA-LeetCode-Journey/
 | [Producer](2026/06-June/26-06-26/producer.py) | Python | O(n) | 26 Jun 2026 |
 | [Python Case2 Is Wrong](2026/06-June/26-06-26/python-case2-is-wrong.cpp) | C++ | O(n) | 26 Jun 2026 |
 | [Q1. Best Reachable Tower©Leetcode(17 01)](2026/06-June/26-06-26/q1-best-reachable-tower-leetcode-17-01.cpp) | C++ | O(n) | 26 Jun 2026 |
-| [Queue](2026/02-February/15-02-26/queue.cpp) | C++ | O(n) | 15 Feb 2026 |
 | [Queue](2026/05-May/09-05-26/queue.cpp) | C++ | O(n) | 09 May 2026 |
+| [Queue](2026/02-February/15-02-26/queue.cpp) | C++ | O(n) | 15 Feb 2026 |
 | [Quick Sort](2026/06-June/26-06-26/quick-sort.cpp) | C++ | O(n) | 26 Jun 2026 |
-| [Quicksort](2026/02-February/12-02-26/quicksort.cpp) | C++ | O(n) | 12 Feb 2026 |
 | [Quicksort](2026/02-February/13-02-26/quicksort.cpp) | C++ | O(n) | 13 Feb 2026 |
+| [Quicksort](2026/02-February/12-02-26/quicksort.cpp) | C++ | O(n) | 12 Feb 2026 |
 | [Recursion](2026/02-February/03-02-26/recursion.cpp) | C++ | O(n) | 03 Feb 2026 |
 | [Recursion Revision](2026/02-February/08-02-26/recursion-revision.cpp) | C++ | O(n) | 08 Feb 2026 |
 | [Secondlargest](2026/06-June/26-06-26/secondlargest.cpp) | C++ | O(n) | 26 Jun 2026 |
